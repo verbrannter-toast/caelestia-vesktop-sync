@@ -1,9 +1,9 @@
 {
   "id": "vesktop-theme-sync",
   "name": "Vesktop theme sync",
-  "description": "Keeps a Midnight-based Vesktop/Vencord theme in step with the Caelestia colour scheme. It rewrites caelestia.theme.css in the client's themes folder whenever the scheme changes, so the theme follows your wallpaper.",
+  "description": "Keeps a Midnight-based Vesktop/Vencord theme in step with the Caelestia colour scheme. It rewrites caelestia.theme.css in the client's themes folder whenever the scheme changes, so the theme follows your wallpaper. (DON'T FORGET TO ENABLE THE THEME IN VENCORD/VESKTOP!)",
   "icon": "palette",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "quickshell",
   "category": "appearance",
   "restart": false,
