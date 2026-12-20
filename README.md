@@ -5,8 +5,8 @@ Keeps a Midnight-based Vesktop / Vencord theme in step with the Caelestia colour
 ## Setup
 
 1. Enable the plugin.
-2. In Vesktop open Settings > Vencord > Themes and turn on `Midnight (Caelestia)`. If the themes folder does not exist yet, use "Open Themes Folder" there once so it gets created.
-3. Pick your client under the plugin's settings (Vesktop, Vesktop Flatpak, Vencord or Equibop), or set a folder override.
+2. In Vesktop open Settings > Vencord Settings > Themes and turn on `Midnight (Caelestia)`. If the themes folder does not exist yet, use "Open Themes Folder" there once so it gets created.
+3. Pick your client under the plugin's settings (Vesktop, Vesktop Flatpak, Vencord or Equibop), or set a folder override. (This should theoretically also work with BetterDiscord or other CSS based theme clients but I that wasn't yet verified)
 
 ## Settings
 
