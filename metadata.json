@@ -36,32 +36,32 @@
     },
     {
       "id": "client",
-      "label": "Discord client",
-      "description": "Picks the themes folder the theme file is written to.",
+      "label": "Client",
+      "description": "Picks the themes folder to write to. Flatpak means the Vesktop Flatpak.",
       "group": "General",
       "icon": "forum",
       "type": "enum",
       "default": "Vesktop",
       "options": [
         "Vesktop",
-        "Vesktop (Flatpak)",
+        "Flatpak",
         "Vencord",
         "Equibop"
       ]
     },
     {
       "id": "outputFolder",
-      "label": "Themes folder override",
+      "label": "Themes folder",
       "description": "Writes the theme here instead of the client's usual folder. Leave empty to use the client setting.",
       "group": "General",
       "icon": "folder",
       "type": "text",
       "default": "",
-      "placeholder": "~/.config/vesktop/themes"
+      "placeholder": "~/.config/…/themes"
     },
     {
       "id": "keepStatusColours",
-      "label": "Keep Discord status colours",
+      "label": "Default status colours",
       "description": "On keeps online, idle, do not disturb and streaming at Discord's own colours. Off colours them from the scheme.",
       "group": "Colours",
       "icon": "circle",
@@ -70,13 +70,13 @@
     },
     {
       "id": "customBase",
-      "label": "Custom base CSS",
+      "label": "Base CSS",
       "description": "Your own theme options file (fonts, sizes). Colours after its colour options comment are replaced. Empty uses the bundled one.",
       "group": "Advanced",
       "icon": "description",
       "type": "text",
       "default": "",
-      "placeholder": "~/.config/caelestia/vesktop/base.css"
+      "placeholder": "~/…/base.css"
     }
   ]
 }
